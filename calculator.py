@@ -5,7 +5,7 @@ def calculator():
     print("Subtraction")
     print("Multiplication")
     print("Division")
-
+ 
     num1 = float(input("Enter fisrt number:"))
     operator = input("Enter operator:")
     num2 = float(input("Enter second number:"))
@@ -16,11 +16,11 @@ def calculator():
         result = num1 - num2
     elif operator == "*":
         result = num1 * num2
-    elif operator == "/":
+    elif operator == "/": 
         result = num1 / num2
     else:
         result = "Invalid operator"
     
     print(f"Result:{num1} {operator} {num2} = {result}")
 
-calculator()
+calculator()   
